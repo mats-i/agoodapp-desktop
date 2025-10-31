@@ -1,8 +1,8 @@
 {
-  "name": "agoodmember",
-  "productName": "AGoodMember",
+  "name": "agoodapp",
+  "productName": "AGoodApp",
   "version": "1.0.0",
-  "description": "AGoodMember Desktop App - Projekthantering, tidsrapportering och medlemshantering",
+  "description": "AGoodApp Desktop - Works with AGoodSport, AGoodMember and more",
   "main": "main.js",
   "author": "AGoodID",
   "license": "ISC",
@@ -14,8 +14,8 @@
     "build:linux": "electron-builder --linux"
   },
   "build": {
-    "appId": "se.agoodid.agoodmember",
-    "productName": "AGoodMember",
+    "appId": "se.agoodid.agoodapp",
+    "productName": "AGoodApp",
     "directories": {
       "output": "dist"
     },

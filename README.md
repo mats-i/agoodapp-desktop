@@ -1,6 +1,6 @@
-# AGoodMember Desktop
+# AGoodApp Desktop
 
-Desktop-applikation för AGoodMember byggd med Electron.
+Universal desktop app for AGoodSport, AGoodMember and other AGoodID products, built with Electron.
 
 ## Snabbstart
 
